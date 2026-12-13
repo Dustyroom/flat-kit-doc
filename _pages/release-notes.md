@@ -5,6 +5,11 @@ permalink: /release-notes/
 toc: false
 ---
 
+## 4.9.17 <small>(Pending Asset Store review)</small>
+
+- Fixed surface, shadow, and terrain shader compilation in Unity 6.7 LTS with URP 17.7.
+- Verified the Desert demo and other included scenes on Unity 6.7.
+
 ## 4.9.16 <small>(2026-11-27)</small>
 
 - Verified package export with Unity 6.6.0f1.
