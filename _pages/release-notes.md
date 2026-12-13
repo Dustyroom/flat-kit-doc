@@ -5,6 +5,10 @@ permalink: /release-notes/
 toc: false
 ---
 
+## 4.9.16 <small>(2026-11-27)</small>
+
+- Verified package export with Unity 6.6.0f1.
+
 ## 4.9.15 <small>(2026-10-29)</small>
 
 - Fixed fullscreen effect shader build errors caused by system regional settings.
