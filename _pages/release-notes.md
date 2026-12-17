@@ -5,6 +5,10 @@ permalink: /release-notes/
 toc: false
 ---
 
+## 4.9.18 <small>(2026-12-16)</small>
+
+- Fixed shader compilation in the URP deferred rendering path on Unity 6.7 LTS. Verified on macOS Metal.
+
 ## 4.9.17 <small>(2026-12-13)</small>
 
 - Fixed surface, shadow, and terrain shader compilation in Unity 6.7 LTS with URP 17.7.
